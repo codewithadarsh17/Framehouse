@@ -36,9 +36,14 @@ body > p {
     padding: 10px;
     border-radius: 8px;
     box-shadow: 0 4px 8px rgba(0, 0, 0.1);
-    width: 10050;
-    min-width: 100%;
-    
+    width: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+
+}
+
+.photo-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
 }
 
 .photo-card img {
